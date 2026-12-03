@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --midnight: #07050a;
+    --midnight-soft: #100914;
+    --burgundy: #5b0e2d;
+    --burgundy-glow: #881337;
+    --rose-pink: #fb7185;
+    --rose-gold: #e6b8a2;
+    --rose-gold-light: #f6d8cc;
+  }
+
+  html {
+    background-color: #07050a;
+    color: #fdf2f5;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    background-color: #07050a;
+    overflow-x: hidden;
+  }
+}
+
+.font-serif-editorial {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.font-handwritten {
+  font-family: "Great Vibes", cursive;
+}
+
+.font-note {
+  font-family: "Caveat", cursive;
+}
+
+.text-rose-gold {
+  background: linear-gradient(135deg, #fce7df 0%, #e6b8a2 45%, #f472b6 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-champagne {
+  background: linear-gradient(135deg, #fff5f7 0%, #f3d1c2 55%, #d4958a 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.glass-love {
+  background: linear-gradient(
+    145deg,
+    rgba(28, 13, 24, 0.72) 0%,
+    rgba(13, 7, 16, 0.82) 100%
+  );
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(230, 184, 162, 0.22);
+  box-shadow:
+    0 20px 50px rgba(0, 0, 0, 0.55),
+    inset 0 1px 0 rgba(255, 228, 230, 0.12);
+}
+
+.glass-love-soft {
+  background: rgba(20, 10, 19, 0.56);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(251, 113, 133, 0.18);
+}
+
+.rose-gold-border {
+  border: 1px solid rgba(230, 184, 162, 0.3);
+}
+
+.glow-heart-shadow {
+  filter: drop-shadow(0 0 18px rgba(244, 63, 94, 0.55))
+    drop-shadow(0 0 36px rgba(159, 18, 57, 0.35));
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #07050a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #881337, #e6b8a2);
+  border-radius: 9999px;
+}
+
+/* Polaroid Paper Texture */
+.polaroid-paper {
+  background: linear-gradient(180deg, #fffaf8 0%, #f9efe9 100%);
+  box-shadow:
+    0 24px 48px rgba(0, 0, 0, 0.65),
+    0 0 0 1px rgba(230, 184, 162, 0.25);
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(2deg);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="heartGrad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FB7185" />
+      <stop offset="50%" stop-color="#9F1239" />
+      <stop offset="100%" stop-color="#5B0E2D" />
+    </linearGradient>
+    <linearGradient id="goldBorder" x1="10" y1="10" x2="54" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6D5C6" />
+      <stop offset="100%" stop-color="#D4958A" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#09050D" />
+  <path
+    d="M32 54C32 54 10 40.4 10 23.5C10 15.8 16.1 10 23.2 10C27.4 10 30.8 12.1 32 14.9C33.2 12.1 36.6 10 40.8 10C47.9 10 54 15.8 54 23.5C54 40.4 32 54 32 54Z"
+    fill="url(#heartGrad)"
+    stroke="url(#goldBorder)"
+    stroke-width="2"
+  />
+  <text
+    x="32"
+    y="34"
+    text-anchor="middle"
+    fill="#FFF1F2"
+    font-family="Georgia, serif"
+    font-size="13"
+    font-weight="700"
+    letter-spacing="0.5"
+  >
+    S&amp;S
+  </text>
+</svg>
